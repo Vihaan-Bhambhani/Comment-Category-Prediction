@@ -215,11 +215,15 @@ The tests check the corrected sensitive-topic logic, empty-text safety, finite f
 │   └── leaderboard_scores.png
 ├── notebooks/
 │   └── README.md
+├── outputs/
+│   └── .gitkeep
 ├── reports/
 │   ├── data_profile.json
 │   ├── historical_oof_results.csv
-│   └── leaderboard_scores.csv
+│   ├── leaderboard_scores.csv
+│   └── quick_smoke_test.md
 ├── src/
+│   ├── __init__.py
 │   ├── features.py
 │   ├── metrics.py
 │   ├── schema.py
@@ -227,7 +231,8 @@ The tests check the corrected sensitive-topic logic, empty-text safety, finite f
 │   └── train_baseline.py
 └── tests/
     ├── test_features.py
-    └── test_target_encoding.py
+    ├── test_target_encoding.py
+    └── test_train_baseline.py
 ```
 
 ## Reproducibility and scope
