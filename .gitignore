@@ -1,0 +1,27 @@
+# Competition data: obtain privately from the Kaggle competition.
+data/*.csv
+*.csv
+!data/README.md
+!reports/*.csv
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook / experiment outputs
+.ipynb_checkpoints/
+outputs/*
+!outputs/.gitkeep
+*.model
+*.pkl
+*.joblib
+
+# Local secrets / OS noise
+.env
+.DS_Store
+Thumbs.db

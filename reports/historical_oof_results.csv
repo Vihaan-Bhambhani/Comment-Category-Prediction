@@ -1,0 +1,10 @@
+stage,model,oof_macro_f1,oof_accuracy
+Level 1,SGDClassifier — combined word/character TF-IDF,0.70415,0.79253
+Level 1,Logistic Regression — word TF-IDF,0.69096,0.77927
+Level 1,Absolute NB-log-ratio-weighted Logistic Regression (OvR),0.7132,0.80464
+Level 1,LightGBM — tabular,0.6606,0.86604
+Level 1,LightGBM — tabular + SVD,0.7572,0.89132
+Level 1,LightGBM — tabular + sparse word TF-IDF,0.80956,0.90842
+Level 1,LightGBM — minority-focused tabular + SVD,0.75846,0.88969
+Level 2,Three-seed LightGBM meta-learner,0.82988,0.9155
+Post-processing,Median class-wise probability multipliers,0.83716,0.9196

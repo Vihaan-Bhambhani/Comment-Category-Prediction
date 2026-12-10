@@ -1,0 +1,44 @@
+{
+  "train_rows": 198000,
+  "test_rows": 102000,
+  "train_columns": 15,
+  "test_columns": 14,
+  "target_classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "class_counts": {
+    "0": 114173,
+    "1": 15918,
+    "2": 62440,
+    "3": 5469
+  },
+  "class_percentages": {
+    "0": 57.663,
+    "1": 8.039,
+    "2": 31.535,
+    "3": 2.762
+  },
+  "missing_values": {
+    "race": 145423,
+    "religion": 145423,
+    "gender": 145423,
+    "comment": 1
+  },
+  "category_missing_masks_identical": true,
+  "post_id": {
+    "train_unique": 52,
+    "test_unique": 45,
+    "test_rows_with_train_seen_post_id_pct": 100.0,
+    "top_5_training_posts_share_pct": 84.194,
+    "top_6_training_posts_share_pct": 90.915,
+    "largest_post_training_rows": 69529
+  },
+  "exact_duplicate_comments_non_null": 157,
+  "date_range": {
+    "min": "2022-04-29 14:50:48.488476+00:00",
+    "max": "2024-06-11 04:41:08.821674+00:00"
+  }
+}
