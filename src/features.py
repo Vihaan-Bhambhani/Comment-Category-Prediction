@@ -91,7 +91,8 @@ def engineer_numeric_features(
 
     out["comment_len"] = comment_len
     out["comment_words"] = word_count
-    out["avg_word_len"] = (comment_len / safe_word_count).replace([np.inf, -np.inf], np.nan).fillna(0)
+    non_whitespace_chars = comment.str.replace(r"\s+", "", regex=True).str.len().astype(np.float32)
+    out["avg_word_len"] = (non_whitespace_chars / safe_word_count).replace([np.inf, -np.inf], np.nan).fillna(0)
     out["special_chars"] = comment.str.count(r"[^a-zA-Z0-9\s]")
     out["special_ratio"] = out["special_chars"] / (comment_len + 1)
     out["upper_ratio"] = comment.str.count(r"[A-Z]") / (comment_len + 1)
