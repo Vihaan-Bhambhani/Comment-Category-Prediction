@@ -37,6 +37,8 @@ def test_sensitive_flags_are_derived_from_category_values():
     assert numeric["has_sensitive"].tolist() == [0, 1, 1, 1, 1]
     assert numeric["sensitive_cnt"].tolist() == [0, 1, 1, 1, 1]
     assert categorical.loc[0, "race"] == "none"
+    # Mean token length excludes whitespace but retains punctuation attached to tokens.
+    assert np.isclose(numeric.loc[0, "avg_word_len"], np.mean([6, 4, 2, 1, 4, 8]))
     assert len(NUMERIC_FEATURES) == 52
 
 
